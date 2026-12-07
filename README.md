@@ -4,6 +4,10 @@ A mobile-friendly HTML5 Canvas Pong game with an OLED-black background, neon vis
 
 **Play live:** [nadidoug.github.io/retropong](https://nadidoug.github.io/retropong/)
 
+## Portfolio context
+
+An interactive browser project demonstrating responsive interfaces, input handling, and canvas-based animation. The live demo is the primary way to evaluate the experience.
+
 ## Gameplay
 
 - Move the left paddle with a mouse or vertical touch gesture.
